@@ -15776,6 +15776,1146 @@
       "respuesta": "B",
       "explicacion": "Se factoriza P(x) = (x + 2)(x + 1)(x − 1)(x − 2). Sus raíces reales son −2, −1, 1, 2. El análisis de signos indica: (−∞, −2): positivo; (−2, −1): negativo; (−1, 1): positivo; (1, 2): negativo; (2, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−∞, −2) ∪ (−1, 1) ∪ (2, ∞).",
       "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-001",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad racional y escribe su conjunto solución en intervalos: (x − 2) / (x + 1) > 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−1, 2)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −1) ∪ [2, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −1) ∪ (2, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−1, 2]"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −1) ∪ (1, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −1) ∪ (3, ∞)"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 2. Valores excluidos del dominio (denominador cero): -1. Tabla de signos: (−∞, -1): +; (-1, 2): −; (2, ∞): +. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −1) ∪ (2, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-002",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución, respetando los valores excluidos del denominador: (x + 3) / (x − 4) ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −3) ∪ (4, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−3, 4)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −3] ∪ (4, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "[−3, 4)"
+        },
+        {
+          "id": "E",
+          "texto": "[−4, 4)"
+        },
+        {
+          "id": "F",
+          "texto": "[−2, 4)"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -3. Valores excluidos del dominio (denominador cero): 4. Tabla de signos: (−∞, -3): +; (-3, 4): −; (4, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: [−3, 4).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-003",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es el conjunto solución de la desigualdad racional (x − 1) / (x − 5) ≥ 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, 1) ∪ (5, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(1, 5)"
+        },
+        {
+          "id": "C",
+          "texto": "[1, 5)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, 0] ∪ (5, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, 1] ∪ (5, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, 2] ∪ (5, ∞)"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 1. Valores excluidos del dominio (denominador cero): 5. Tabla de signos: (−∞, 1): +; (1, 5): −; (5, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, 1] ∪ (5, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-004",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad racional y escribe su conjunto solución en intervalos: (x + 2) / (x − 3) < 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −2) ∪ (3, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −2] ∪ (3, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "[−2, 3)"
+        },
+        {
+          "id": "D",
+          "texto": "(−3, 3)"
+        },
+        {
+          "id": "E",
+          "texto": "(−1, 3)"
+        },
+        {
+          "id": "F",
+          "texto": "(−2, 3)"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -2. Valores excluidos del dominio (denominador cero): 3. Tabla de signos: (−∞, -2): +; (-2, 3): −; (3, ∞): +. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (−2, 3).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-005",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución, respetando los valores excluidos del denominador: (x + 4) / (x − 2) > 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −4) ∪ (2, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−4, 2)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −4] ∪ (2, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "[−4, 2)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −5) ∪ (2, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −3) ∪ (2, ∞)"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -4. Valores excluidos del dominio (denominador cero): 2. Tabla de signos: (−∞, -4): +; (-4, 2): −; (2, ∞): +. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −4) ∪ (2, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-006",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es el conjunto solución de la desigualdad racional (x − 3) / (x + 5) ≤ 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −5) ∪ (3, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−5, 3]"
+        },
+        {
+          "id": "C",
+          "texto": "(−5, 3)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −5) ∪ [3, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−5, 2]"
+        },
+        {
+          "id": "F",
+          "texto": "(−5, 4]"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 3. Valores excluidos del dominio (denominador cero): -5. Tabla de signos: (−∞, -5): +; (-5, 3): −; (3, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−5, 3].",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-007",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad racional y escribe su conjunto solución en intervalos: (x) / (x − 3) < 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, 0) ∪ (3, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, 0] ∪ (3, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(0, 3)"
+        },
+        {
+          "id": "D",
+          "texto": "[0, 3)"
+        },
+        {
+          "id": "E",
+          "texto": "(−1, 3)"
+        },
+        {
+          "id": "F",
+          "texto": "(1, 3)"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 0. Valores excluidos del dominio (denominador cero): 3. Tabla de signos: (−∞, 0): +; (0, 3): −; (3, ∞): +. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (0, 3).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-008",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución, respetando los valores excluidos del denominador: (x + 1) / (x − 2) ≥ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −1) ∪ (2, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−1, 2)"
+        },
+        {
+          "id": "C",
+          "texto": "[−1, 2)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −1] ∪ (2, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −2] ∪ (2, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, 0] ∪ (2, ∞)"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -1. Valores excluidos del dominio (denominador cero): 2. Tabla de signos: (−∞, -1): +; (-1, 2): −; (2, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −1] ∪ (2, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-009",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es el conjunto solución de la desigualdad racional (x − 5) / (x + 2) > 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−2, 5)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −2) ∪ [5, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−2, 5]"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −2) ∪ (4, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −2) ∪ (5, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −2) ∪ (6, ∞)"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 5. Valores excluidos del dominio (denominador cero): -2. Tabla de signos: (−∞, -2): +; (-2, 5): −; (5, ∞): +. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −2) ∪ (5, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-010",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad racional y escribe su conjunto solución en intervalos: (x + 5) / (x + 1) ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −5) ∪ (−1, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−5, −1)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −5] ∪ (−1, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "[−6, −1)"
+        },
+        {
+          "id": "E",
+          "texto": "[−4, −1)"
+        },
+        {
+          "id": "F",
+          "texto": "[−5, −1)"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -5. Valores excluidos del dominio (denominador cero): -1. Tabla de signos: (−∞, -5): +; (-5, -1): −; (-1, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: [−5, −1).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-011",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución, respetando los valores excluidos del denominador: (x − 4) / (x) < 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(0, 4)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, 0) ∪ (4, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, 0) ∪ [4, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(0, 4]"
+        },
+        {
+          "id": "E",
+          "texto": "(0, 3)"
+        },
+        {
+          "id": "F",
+          "texto": "(0, 5)"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 4. Valores excluidos del dominio (denominador cero): 0. Tabla de signos: (−∞, 0): +; (0, 4): −; (4, ∞): +. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (0, 4).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-012",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es el conjunto solución de la desigualdad racional (x + 2) / (x − 1) ≥ 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −2) ∪ (1, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −2] ∪ (1, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−2, 1)"
+        },
+        {
+          "id": "D",
+          "texto": "[−2, 1)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −3] ∪ (1, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −1] ∪ (1, ∞)"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -2. Valores excluidos del dominio (denominador cero): 1. Tabla de signos: (−∞, -2): +; (-2, 1): −; (1, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −2] ∪ (1, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-013",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad racional y escribe su conjunto solución en intervalos: −(x + 3) / (x − 1) > 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −3) ∪ (1, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "[−3, 1)"
+        },
+        {
+          "id": "C",
+          "texto": "(−3, 1)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −3] ∪ (1, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−4, 1)"
+        },
+        {
+          "id": "F",
+          "texto": "(−2, 1)"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -3. Valores excluidos del dominio (denominador cero): 1. Tabla de signos: (−∞, -3): −; (-3, 1): +; (1, ∞): −. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (−3, 1).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-014",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución, respetando los valores excluidos del denominador: −(x − 4) / (x + 4) ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−4, 4)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −4) ∪ (4, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−4, 4]"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −4) ∪ [4, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −4) ∪ [3, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −4) ∪ [5, ∞)"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 4. Valores excluidos del dominio (denominador cero): -4. Tabla de signos: (−∞, -4): −; (-4, 4): +; (4, ∞): −. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −4) ∪ [4, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-015",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es el conjunto solución de la desigualdad racional −(x) / (x + 3) ≥ 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−3, 0)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −3) ∪ (0, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −3) ∪ [0, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−3, −1]"
+        },
+        {
+          "id": "E",
+          "texto": "(−3, 0]"
+        },
+        {
+          "id": "F",
+          "texto": "(−3, 1]"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 0. Valores excluidos del dominio (denominador cero): -3. Tabla de signos: (−∞, -3): −; (-3, 0): +; (0, ∞): −. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−3, 0].",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-016",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad racional y escribe su conjunto solución en intervalos: (x − 3)(x + 1) / (x − 2) > 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −1) ∪ (2, 3)"
+        },
+        {
+          "id": "B",
+          "texto": "[−1, 2) ∪ [3, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −1] ∪ (2, 3]"
+        },
+        {
+          "id": "D",
+          "texto": "(−1, 2) ∪ (2, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−1, 2) ∪ (4, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−1, 2) ∪ (3, ∞)"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -1, 3. Valores excluidos del dominio (denominador cero): 2. Tabla de signos: (−∞, -1): −; (-1, 2): +; (2, 3): −; (3, ∞): +. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (−1, 2) ∪ (3, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-017",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución, respetando los valores excluidos del denominador: (x + 4)(x − 1) / (x − 3) ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −4] ∪ [1, 3)"
+        },
+        {
+          "id": "B",
+          "texto": "(−4, 1) ∪ (3, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −4) ∪ (1, 3)"
+        },
+        {
+          "id": "D",
+          "texto": "[−4, 1] ∪ (3, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −5] ∪ [1, 3)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −3] ∪ [1, 3)"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -4, 1. Valores excluidos del dominio (denominador cero): 3. Tabla de signos: (−∞, -4): −; (-4, 1): +; (1, 3): −; (3, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −4] ∪ [1, 3).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-018",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es el conjunto solución de la desigualdad racional −(x − 2)(x − 4) / (x + 1) ≥ 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −1) ∪ (2, 4)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −1) ∪ [2, 4]"
+        },
+        {
+          "id": "C",
+          "texto": "(−1, 2) ∪ (4, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−1, 2] ∪ [4, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −1) ∪ [1, 4]"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −1) ∪ [3, 4]"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 2, 4. Valores excluidos del dominio (denominador cero): -1. Tabla de signos: (−∞, -1): +; (-1, 2): −; (2, 4): +; (4, ∞): −. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −1) ∪ [2, 4].",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-019",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad racional y escribe su conjunto solución en intervalos: (x + 3)(x) / (x − 4) < 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−3, 0) ∪ (4, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "[−3, 0] ∪ (4, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −3) ∪ (0, 4)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −3] ∪ [0, 4)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −4) ∪ (0, 4)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −2) ∪ (0, 4)"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -3, 0. Valores excluidos del dominio (denominador cero): 4. Tabla de signos: (−∞, -3): −; (-3, 0): +; (0, 4): −; (4, ∞): +. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −3) ∪ (0, 4).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-020",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución, respetando los valores excluidos del denominador: (x + 2) / (x − 1)(x − 4) > 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −2) ∪ (1, 4)"
+        },
+        {
+          "id": "B",
+          "texto": "[−2, 1) ∪ (4, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −2] ∪ (1, 4)"
+        },
+        {
+          "id": "D",
+          "texto": "(−2, 1) ∪ (4, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−3, 1) ∪ (4, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−1, 1) ∪ (4, ∞)"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -2. Valores excluidos del dominio (denominador cero): 1, 4. Tabla de signos: (−∞, -2): −; (-2, 1): +; (1, 4): −; (4, ∞): +. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (−2, 1) ∪ (4, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-021",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es el conjunto solución de la desigualdad racional (x − 3) / (x + 4)(x) ≤ 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−4, 0) ∪ (3, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −4) ∪ (0, 3)"
+        },
+        {
+          "id": "C",
+          "texto": "(−4, 0) ∪ [3, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −4) ∪ (0, 2]"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −4) ∪ (0, 3]"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −4) ∪ (0, 4]"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 3. Valores excluidos del dominio (denominador cero): -4, 0. Tabla de signos: (−∞, -4): −; (-4, 0): +; (0, 3): −; (3, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −4) ∪ (0, 3].",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-022",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad racional y escribe su conjunto solución en intervalos: (x − 2)² / (x + 1) ≥ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−1, 2) ∪ (2, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −1)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −1) ∪ {2}"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −1) ∪ [2, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−2, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−1, ∞)"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 2. Valores excluidos del dominio (denominador cero): -1. Tabla de signos: (−∞, -1): −; (-1, 2): +; (2, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−1, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-023",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución, respetando los valores excluidos del denominador: (x + 2)(x − 2) / (x − 2) ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −2]"
+        },
+        {
+          "id": "B",
+          "texto": "(−2, 2) ∪ (2, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −2)"
+        },
+        {
+          "id": "D",
+          "texto": "[−2, 2) ∪ (2, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −3]"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −1]"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -2, 2. Valores excluidos del dominio (denominador cero): 2. Tabla de signos: (−∞, -2): −; (-2, 2): +; (2, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −2].",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-024",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es el conjunto solución de la desigualdad racional (x − 1) / (x − 2)² > 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, 1)"
+        },
+        {
+          "id": "B",
+          "texto": "(1, 2) ∪ (2, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "[1, 2) ∪ (2, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, 1]"
+        },
+        {
+          "id": "E",
+          "texto": "(0, 2) ∪ (2, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(2, ∞)"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 1. Valores excluidos del dominio (denominador cero): 2. Tabla de signos: (−∞, 1): −; (1, 2): +; (2, ∞): +. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (1, 2) ∪ (2, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-025",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad racional y escribe su conjunto solución en intervalos: (x + 2)(x − 4) / (x + 3) ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−3, −2) ∪ (4, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −3) ∪ (−2, 4)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −3) ∪ [−2, 4]"
+        },
+        {
+          "id": "D",
+          "texto": "(−3, −2] ∪ [4, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −3) ∪ (−3, 4]"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −3) ∪ [−1, 4]"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -2, 4. Valores excluidos del dominio (denominador cero): -3. Tabla de signos: (−∞, -3): −; (-3, -2): +; (-2, 4): −; (4, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −3) ∪ [−2, 4].",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-026",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "avanzado",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución, respetando los valores excluidos del denominador: (x + 2)(x − 3) / (x + 4)(x − 1) ≥ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −4) ∪ (−2, 1) ∪ (3, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−4, −2) ∪ (1, 3)"
+        },
+        {
+          "id": "C",
+          "texto": "(−4, −2] ∪ (1, 3]"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −4) ∪ [−2, 1) ∪ [3, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −4) ∪ [−3, 1) ∪ [3, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −4) ∪ [−1, 1) ∪ [3, ∞)"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -2, 3. Valores excluidos del dominio (denominador cero): -4, 1. Tabla de signos: (−∞, -4): +; (-4, -2): −; (-2, 1): +; (1, 3): −; (3, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −4) ∪ [−2, 1) ∪ [3, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-027",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "avanzado",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es el conjunto solución de la desigualdad racional (x + 3)(x − 1)(x − 4) / (x + 1)(x − 2) < 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−3, −1) ∪ (1, 2) ∪ (4, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "[−3, −1) ∪ [1, 2) ∪ [4, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −3] ∪ (−1, 1] ∪ (2, 4]"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −4) ∪ (−1, 1) ∪ (2, 4)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −3) ∪ (−1, 1) ∪ (2, 4)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −2) ∪ (−1, 1) ∪ (2, 4)"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -3, 1, 4. Valores excluidos del dominio (denominador cero): -1, 2. Tabla de signos: (−∞, -3): −; (-3, -1): +; (-1, 1): −; (1, 2): +; (2, 4): −; (4, ∞): +. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −3) ∪ (−1, 1) ∪ (2, 4).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-028",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "avanzado",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad racional y escribe su conjunto solución en intervalos: (x − 2)²(x + 1) / (x − 3)(x + 3) ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−3, −1) ∪ (3, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −3) ∪ (−1, 2) ∪ (2, 3)"
+        },
+        {
+          "id": "C",
+          "texto": "(−3, −1] ∪ {2} ∪ (3, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −3) ∪ [−1, 3) ∪ {4}"
+        },
+        {
+          "id": "E",
+          "texto": "(−3, −1] ∪ [2, 3)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −3) ∪ [−1, 3)"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -1, 2. Valores excluidos del dominio (denominador cero): -3, 3. Tabla de signos: (−∞, -3): −; (-3, -1): +; (-1, 2): −; (2, 3): −; (3, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −3) ∪ [−1, 3).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-029",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "avanzado",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución, respetando los valores excluidos del denominador: (x − 2)(x + 4) / (x − 2)(x + 1) > 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −4) ∪ (−1, 2) ∪ (2, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−4, −1)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −4] ∪ (−1, 2) ∪ (2, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "[−4, −1)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −4) ∪ (−1, 1) ∪ (2, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −4) ∪ (−1, 2) ∪ (3, ∞)"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: -4, 2. Valores excluidos del dominio (denominador cero): -1, 2. Tabla de signos: (−∞, -4): +; (-4, -1): −; (-1, 2): +; (2, ∞): +. La desigualdad es estricta: los ceros del numerador no se incluyen. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −4) ∪ (−1, 2) ∪ (2, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-RAC-030",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Racionales",
+      "dificultad": "avanzado",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es el conjunto solución de la desigualdad racional (x − 1)² / (x + 2)(x − 4) ≥ 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −2) ∪ (4, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −2) ∪ {1} ∪ (4, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−2, 1) ∪ (1, 4)"
+        },
+        {
+          "id": "D",
+          "texto": "(−2, 4)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −2) ∪ {0} ∪ (4, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −2) ∪ {2} ∪ (4, ∞)"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se estudia el signo del cociente. Ceros del numerador: 1. Valores excluidos del dominio (denominador cero): -2, 4. Tabla de signos: (−∞, -2): +; (-2, 1): −; (1, 4): −; (4, ∞): +. La igualdad permite incluir ceros del numerador que no anulen el denominador. Los valores excluidos del denominador nunca se admiten. Solución: (−∞, −2) ∪ {1} ∪ (4, ∞).",
+      "puntaje": 1
     }
   ]
 }
