@@ -14636,6 +14636,1146 @@
       "respuesta": "A",
       "explicacion": "Se resuelven las dos condiciones: x > −4 y x ≤ 6. La intersección de ambas es −4 < x ≤ 6. El signo estricto excluye el extremo correspondiente.",
       "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-001",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad polinomial en notación de intervalos: x² + x − 6 < 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "[−3, 2]"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −3) ∪ (2, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−3, 2)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −3] ∪ [2, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−3, 3)"
+        },
+        {
+          "id": "F",
+          "texto": "(−3, 1)"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se factoriza P(x) = (x − 2)(x + 3). Sus raíces reales son −3, 2. El análisis de signos indica: (−∞, −3): positivo; (−3, 2): negativo; (2, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−3, 2).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-002",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución (en intervalos) de: x² − 5x + 4 ≥ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(1, 4)"
+        },
+        {
+          "id": "B",
+          "texto": "[1, 4]"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, 1) ∪ (4, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, 1] ∪ [4, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, 1] ∪ [5, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, 1] ∪ [3, ∞)"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se factoriza P(x) = (x − 4)(x − 1). Sus raíces reales son 1, 4. El análisis de signos indica: (−∞, 1): positivo; (1, 4): negativo; (4, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es (−∞, 1] ∪ [4, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-003",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución en intervalos de x² + 7x + 10 ≤ 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−5, −2)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −5) ∪ (−2, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −5] ∪ [−2, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "[−5, −1]"
+        },
+        {
+          "id": "E",
+          "texto": "[−5, −2]"
+        },
+        {
+          "id": "F",
+          "texto": "[−5, −3]"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se factoriza P(x) = (x + 2)(x + 5). Sus raíces reales son −5, −2. El análisis de signos indica: (−∞, −5): positivo; (−5, −2): negativo; (−2, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es [−5, −2].",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-004",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad polinomial en notación de intervalos: x² − 2x − 3 > 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−1, 3)"
+        },
+        {
+          "id": "B",
+          "texto": "[−1, 3]"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −1] ∪ [3, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −1) ∪ (4, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −1) ∪ (2, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −1) ∪ (3, ∞)"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se factoriza P(x) = (x − 3)(x + 1). Sus raíces reales son −1, 3. El análisis de signos indica: (−∞, −1): positivo; (−1, 3): negativo; (3, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−∞, −1) ∪ (3, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-005",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución (en intervalos) de: x² + 3x − 4 < 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−4, 1)"
+        },
+        {
+          "id": "B",
+          "texto": "[−4, 1]"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −4) ∪ (1, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −4] ∪ [1, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−4, 2)"
+        },
+        {
+          "id": "F",
+          "texto": "(−4, 0)"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se factoriza P(x) = (x − 1)(x + 4). Sus raíces reales son −4, 1. El análisis de signos indica: (−∞, −4): positivo; (−4, 1): negativo; (1, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−4, 1).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-006",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución en intervalos de x² + 7x + 6 ≥ 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−6, −1)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −6] ∪ [−1, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "[−6, −1]"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −6) ∪ (−1, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −6] ∪ [0, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −6] ∪ [−2, ∞)"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se factoriza P(x) = (x + 1)(x + 6). Sus raíces reales son −6, −1. El análisis de signos indica: (−∞, −6): positivo; (−6, −1): negativo; (−1, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es (−∞, −6] ∪ [−1, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-007",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad polinomial en notación de intervalos: x² − 7x + 10 ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(2, 5)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, 2) ∪ (5, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "[2, 5]"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, 2] ∪ [5, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "[2, 6]"
+        },
+        {
+          "id": "F",
+          "texto": "[2, 4]"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se factoriza P(x) = (x − 5)(x − 2). Sus raíces reales son 2, 5. El análisis de signos indica: (−∞, 2): positivo; (2, 5): negativo; (5, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es [2, 5].",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-008",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución (en intervalos) de: x² + x − 6 > 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−3, 2)"
+        },
+        {
+          "id": "B",
+          "texto": "[−3, 2]"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −3] ∪ [2, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −3) ∪ (2, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −2) ∪ (2, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −4) ∪ (2, ∞)"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se factoriza P(x) = (x + 3)(x − 2). Sus raíces reales son −3, 2. El análisis de signos indica: (−∞, −3): positivo; (−3, 2): negativo; (2, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−∞, −3) ∪ (2, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-009",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución en intervalos de x² + 3x − 4 ≥ 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−4, 1)"
+        },
+        {
+          "id": "B",
+          "texto": "[−4, 1]"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −4) ∪ (1, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −3] ∪ [1, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −4] ∪ [1, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −5] ∪ [1, ∞)"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se factoriza P(x) = (x + 4)(x − 1). Sus raíces reales son −4, 1. El análisis de signos indica: (−∞, −4): positivo; (−4, 1): negativo; (1, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es (−∞, −4] ∪ [1, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-010",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad polinomial en notación de intervalos: x² − 7x + 6 < 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "[1, 6]"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, 1) ∪ (6, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, 1] ∪ [6, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(1, 7)"
+        },
+        {
+          "id": "E",
+          "texto": "(1, 5)"
+        },
+        {
+          "id": "F",
+          "texto": "(1, 6)"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se factoriza P(x) = (x − 6)(x − 1). Sus raíces reales son 1, 6. El análisis de signos indica: (−∞, 1): positivo; (1, 6): negativo; (6, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (1, 6).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-011",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución (en intervalos) de: x² + 5x + 6 ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "[−3, −2]"
+        },
+        {
+          "id": "B",
+          "texto": "(−3, −2)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −3) ∪ (−2, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −3] ∪ [−2, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "{−2}"
+        },
+        {
+          "id": "F",
+          "texto": "[−4, −2]"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se factoriza P(x) = (x + 3)(x + 2). Sus raíces reales son −3, −2. El análisis de signos indica: (−∞, −3): positivo; (−3, −2): negativo; (−2, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es [−3, −2].",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-012",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución en intervalos de x² + 3x − 10 > 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−5, 2)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −5) ∪ (2, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "[−5, 2]"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −5] ∪ [2, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −5) ∪ (3, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −5) ∪ (1, ∞)"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se factoriza P(x) = (x − 2)(x + 5). Sus raíces reales son −5, 2. El análisis de signos indica: (−∞, −5): positivo; (−5, 2): negativo; (2, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−∞, −5) ∪ (2, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-013",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad polinomial en notación de intervalos: x² − 4x + 3 ≥ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(1, 3)"
+        },
+        {
+          "id": "B",
+          "texto": "[1, 3]"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, 1] ∪ [3, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, 1) ∪ (3, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, 1] ∪ [4, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, 1] ∪ [2, ∞)"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se factoriza P(x) = (x − 3)(x − 1). Sus raíces reales son 1, 3. El análisis de signos indica: (−∞, 1): positivo; (1, 3): negativo; (3, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es (−∞, 1] ∪ [3, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-014",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución (en intervalos) de: x² − 2x − 8 ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−2, 4)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −2) ∪ (4, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −2] ∪ [4, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "[−2, 4]"
+        },
+        {
+          "id": "E",
+          "texto": "[−1, 4]"
+        },
+        {
+          "id": "F",
+          "texto": "[−3, 4]"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se factoriza P(x) = (x + 2)(x − 4). Sus raíces reales son −2, 4. El análisis de signos indica: (−∞, −2): positivo; (−2, 4): negativo; (4, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es [−2, 4].",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-015",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución en intervalos de x² − 9 > 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−3, 3)"
+        },
+        {
+          "id": "B",
+          "texto": "[−3, 3]"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −3] ∪ [3, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −3) ∪ (4, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −3) ∪ (3, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −3) ∪ (2, ∞)"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se factoriza P(x) = (x − 3)(x + 3). Sus raíces reales son −3, 3. El análisis de signos indica: (−∞, −3): positivo; (−3, 3): negativo; (3, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−∞, −3) ∪ (3, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-016",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad polinomial en notación de intervalos: x² − 16 ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−4, 4)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −4) ∪ (4, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −4] ∪ [4, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "[−4, 5]"
+        },
+        {
+          "id": "E",
+          "texto": "[−4, 3]"
+        },
+        {
+          "id": "F",
+          "texto": "[−4, 4]"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se factoriza P(x) = (x − 4)(x + 4). Sus raíces reales son −4, 4. El análisis de signos indica: (−∞, −4): positivo; (−4, 4): negativo; (4, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es [−4, 4].",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-017",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución (en intervalos) de: x² − 25 ≥ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −5] ∪ [5, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−5, 5)"
+        },
+        {
+          "id": "C",
+          "texto": "[−5, 5]"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −5) ∪ (5, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −5] ∪ [6, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −5] ∪ [4, ∞)"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se factoriza P(x) = (x − 5)(x + 5). Sus raíces reales son −5, 5. El análisis de signos indica: (−∞, −5): positivo; (−5, 5): negativo; (5, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es (−∞, −5] ∪ [5, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-018",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución en intervalos de x² − 4 < 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "[−2, 2]"
+        },
+        {
+          "id": "B",
+          "texto": "(−2, 2)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −2) ∪ (2, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −2] ∪ [2, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−2, 3)"
+        },
+        {
+          "id": "F",
+          "texto": "(−2, 1)"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se factoriza P(x) = (x − 2)(x + 2). Sus raíces reales son −2, 2. El análisis de signos indica: (−∞, −2): positivo; (−2, 2): negativo; (2, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−2, 2).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-019",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad polinomial en notación de intervalos: x² + 2x − 15 < 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "[−5, 3]"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −5) ∪ (3, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−5, 3)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −5] ∪ [3, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−4, 3)"
+        },
+        {
+          "id": "F",
+          "texto": "(−6, 3)"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se factoriza P(x) = (x + 5)(x − 3). Sus raíces reales son −5, 3. El análisis de signos indica: (−∞, −5): positivo; (−5, 3): negativo; (3, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−5, 3).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-020",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución (en intervalos) de: x² + 5x + 4 > 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−4, −1)"
+        },
+        {
+          "id": "B",
+          "texto": "[−4, −1]"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −4] ∪ [−1, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −4) ∪ (−1, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −3) ∪ (−1, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −5) ∪ (−1, ∞)"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se factoriza P(x) = (x + 4)(x + 1). Sus raíces reales son −4, −1. El análisis de signos indica: (−∞, −4): positivo; (−4, −1): negativo; (−1, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−∞, −4) ∪ (−1, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-021",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución en intervalos de 2x² − 5x + 2 ≥ 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(1/2, 2)"
+        },
+        {
+          "id": "B",
+          "texto": "[1/2, 2]"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, 1/2) ∪ (2, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, 3/2] ∪ [2, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, 1/2] ∪ [2, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −1/2] ∪ [2, ∞)"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se factoriza P(x) = (2x − 1)(x − 2). Sus raíces reales son 1/2, 2. El análisis de signos indica: (−∞, 1/2): positivo; (1/2, 2): negativo; (2, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es (−∞, 1/2] ∪ [2, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-022",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad polinomial en notación de intervalos: −2x² + x + 3 > 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −1) ∪ (3/2, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −1] ∪ [3/2, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "[−1, 3/2]"
+        },
+        {
+          "id": "D",
+          "texto": "(−1, 5/2)"
+        },
+        {
+          "id": "E",
+          "texto": "(−1, 1/2)"
+        },
+        {
+          "id": "F",
+          "texto": "(−1, 3/2)"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se factoriza P(x) = −(2x − 3)(x + 1). Sus raíces reales son −1, 3/2. El análisis de signos indica: (−∞, −1): negativo; (−1, 3/2): positivo; (3/2, ∞): negativo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−1, 3/2).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-023",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución (en intervalos) de: (x − 3)² > 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, 3) ∪ (3, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "∅"
+        },
+        {
+          "id": "C",
+          "texto": "{3}"
+        },
+        {
+          "id": "D",
+          "texto": "ℝ"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, 4) ∪ (4, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, 2) ∪ (2, ∞)"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se factoriza P(x) = (x − 3)². Sus raíces reales son 3. El análisis de signos indica: (−∞, 3): positivo; (3, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−∞, 3) ∪ (3, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-024",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución en intervalos de (x + 2)² ≤ 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "∅"
+        },
+        {
+          "id": "B",
+          "texto": "{−2}"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −2) ∪ (−2, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "ℝ"
+        },
+        {
+          "id": "E",
+          "texto": "{−1}"
+        },
+        {
+          "id": "F",
+          "texto": "{−3}"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se factoriza P(x) = (x + 2)². Sus raíces reales son −2. El análisis de signos indica: (−∞, −2): positivo; (−2, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es {−2}.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-025",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad polinomial en notación de intervalos: −(x − 1)² ≥ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, 1) ∪ (1, ∞)"
+        },
+        {
+          "id": "B",
+          "texto": "ℝ"
+        },
+        {
+          "id": "C",
+          "texto": "{1}"
+        },
+        {
+          "id": "D",
+          "texto": "∅"
+        },
+        {
+          "id": "E",
+          "texto": "{2}"
+        },
+        {
+          "id": "F",
+          "texto": "{0}"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se factoriza P(x) = −(x − 1)². Sus raíces reales son 1. El análisis de signos indica: (−∞, 1): negativo; (1, ∞): negativo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es {1}.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-026",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución (en intervalos) de: 3x² + 4x − 4 < 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "[−2, 2/3]"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −2) ∪ (2/3, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "(−∞, −2] ∪ [2/3, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−2, 2/3)"
+        },
+        {
+          "id": "E",
+          "texto": "(−2, 5/3)"
+        },
+        {
+          "id": "F",
+          "texto": "(−2, −1/3)"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se factoriza P(x) = (3x − 2)(x + 2). Sus raíces reales son −2, 2/3. El análisis de signos indica: (−∞, −2): positivo; (−2, 2/3): negativo; (2/3, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−2, 2/3).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-027",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución en intervalos de (x − 2)(x + 1)(x − 4) > 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −1) ∪ (2, 4)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −1] ∪ [2, 4]"
+        },
+        {
+          "id": "C",
+          "texto": "[−1, 2] ∪ [4, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−1, 3) ∪ (4, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−1, 2) ∪ (4, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−1, 1) ∪ (4, ∞)"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se factoriza P(x) = (x − 2)(x + 1)(x − 4). Sus raíces reales son −1, 2, 4. El análisis de signos indica: (−∞, −1): negativo; (−1, 2): positivo; (2, 4): negativo; (4, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−1, 2) ∪ (4, ∞).",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-028",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad polinomial en notación de intervalos: (x + 3)(x − 1)(x − 2) ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −3) ∪ (1, 2)"
+        },
+        {
+          "id": "B",
+          "texto": "(−3, 1) ∪ (2, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "[−3, 1] ∪ [2, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −2] ∪ [1, 2]"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −4] ∪ [1, 2]"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −3] ∪ [1, 2]"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se factoriza P(x) = (x + 3)(x − 1)(x − 2). Sus raíces reales son −3, 1, 2. El análisis de signos indica: (−∞, −3): negativo; (−3, 1): positivo; (1, 2): negativo; (2, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es (−∞, −3] ∪ [1, 2].",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-029",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "avanzado",
+      "tipo": "seleccion_unica",
+      "enunciado": "Selecciona el conjunto solución (en intervalos) de: (x − 2)²(x + 1) ≤ 0.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−∞, −1] ∪ {2}"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −1)"
+        },
+        {
+          "id": "C",
+          "texto": "(−1, 2) ∪ (2, ∞)"
+        },
+        {
+          "id": "D",
+          "texto": "[−1, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −1] ∪ {3}"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −1] ∪ {1}"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se factoriza P(x) = (x − 2)²(x + 1). Sus raíces reales son −1, 2. El análisis de signos indica: (−∞, −1): negativo; (−1, 2): positivo; (2, ∞): positivo. Como la desigualdad incluye la igualdad, también se admiten las raíces. El conjunto solución es (−∞, −1] ∪ {2}.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-POL-030",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Polinomiales",
+      "dificultad": "avanzado",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución en intervalos de (x + 2)(x + 1)(x − 1)(x − 2) > 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "(−2, −1) ∪ (1, 2)"
+        },
+        {
+          "id": "B",
+          "texto": "(−∞, −2) ∪ (−1, 1) ∪ (2, ∞)"
+        },
+        {
+          "id": "C",
+          "texto": "[−2, −1] ∪ [1, 2]"
+        },
+        {
+          "id": "D",
+          "texto": "(−∞, −2] ∪ [−1, 1] ∪ [2, ∞)"
+        },
+        {
+          "id": "E",
+          "texto": "(−∞, −1) ∪ (−1, 1) ∪ (2, ∞)"
+        },
+        {
+          "id": "F",
+          "texto": "(−∞, −3) ∪ (−1, 1) ∪ (2, ∞)"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se factoriza P(x) = (x + 2)(x + 1)(x − 1)(x − 2). Sus raíces reales son −2, −1, 1, 2. El análisis de signos indica: (−∞, −2): positivo; (−2, −1): negativo; (−1, 1): positivo; (1, 2): negativo; (2, ∞): positivo. Como la desigualdad es estricta, se excluyen las raíces. El conjunto solución es (−∞, −2) ∪ (−1, 1) ∪ (2, ∞).",
+      "puntaje": 1
     }
   ]
 }
