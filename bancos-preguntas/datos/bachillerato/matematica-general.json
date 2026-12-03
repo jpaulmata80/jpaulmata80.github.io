@@ -13496,6 +13496,1146 @@
       "respuesta": "C",
       "explicacion": "Restricciones: x ≠ -4 y x ≠ 2. Se multiplica en cruz: (2x + 3)(x - 2) = (2x - 1)(x + 4). Los términos cuadráticos se cancelan y se obtiene (-8)x = 2. Entonces x = -1/4, que no anula ningún denominador y comprueba la igualdad.",
       "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-001",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad lineal: 2x+3 < 11.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x > 4"
+        },
+        {
+          "id": "B",
+          "texto": "x < 4"
+        },
+        {
+          "id": "C",
+          "texto": "x ≤ 4"
+        },
+        {
+          "id": "D",
+          "texto": "x < 5"
+        },
+        {
+          "id": "E",
+          "texto": "x < 3"
+        },
+        {
+          "id": "F",
+          "texto": "x > 5"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 2x + 3 < 11. Al reagrupar, (2)x < 8. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x < 4.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-002",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Determina el conjunto solución de: 5x−7 ≥ 8.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≤ 3"
+        },
+        {
+          "id": "B",
+          "texto": "x > 3"
+        },
+        {
+          "id": "C",
+          "texto": "x ≥ 3"
+        },
+        {
+          "id": "D",
+          "texto": "x ≥ 4"
+        },
+        {
+          "id": "E",
+          "texto": "x ≥ 2"
+        },
+        {
+          "id": "F",
+          "texto": "x ≤ 4"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 5x − 7 ≥ 8. Al reagrupar, (5)x ≥ 15. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x ≥ 3.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-003",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución de la desigualdad 9−3x > 0?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x > 3"
+        },
+        {
+          "id": "B",
+          "texto": "x ≤ 3"
+        },
+        {
+          "id": "C",
+          "texto": "x < 4"
+        },
+        {
+          "id": "D",
+          "texto": "x < 3"
+        },
+        {
+          "id": "E",
+          "texto": "x < 2"
+        },
+        {
+          "id": "F",
+          "texto": "x > 4"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: −3x + 9 > 0. Al reagrupar, (−3)x > −9. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x < 3.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-004",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad lineal: 4x+1 ≤ −7.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≥ −2"
+        },
+        {
+          "id": "B",
+          "texto": "x < −2"
+        },
+        {
+          "id": "C",
+          "texto": "x ≤ −1"
+        },
+        {
+          "id": "D",
+          "texto": "x ≤ −3"
+        },
+        {
+          "id": "E",
+          "texto": "x ≤ −2"
+        },
+        {
+          "id": "F",
+          "texto": "x ≥ −1"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 4x + 1 ≤ −7. Al reagrupar, (4)x ≤ −8. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x ≤ −2.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-005",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "basico",
+      "tipo": "seleccion_unica",
+      "enunciado": "Determina el conjunto solución de: −2x+5 ≥ 13.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≥ −4"
+        },
+        {
+          "id": "B",
+          "texto": "x < −4"
+        },
+        {
+          "id": "C",
+          "texto": "x ≤ −3"
+        },
+        {
+          "id": "D",
+          "texto": "x ≤ −5"
+        },
+        {
+          "id": "E",
+          "texto": "x ≥ −3"
+        },
+        {
+          "id": "F",
+          "texto": "x ≤ −4"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: −2x + 5 ≥ 13. Al reagrupar, (−2)x ≥ 8. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x ≤ −4.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-006",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución de la desigualdad 3x+4 > x+10?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x > 3"
+        },
+        {
+          "id": "B",
+          "texto": "x < 3"
+        },
+        {
+          "id": "C",
+          "texto": "x ≥ 3"
+        },
+        {
+          "id": "D",
+          "texto": "x > 4"
+        },
+        {
+          "id": "E",
+          "texto": "x > 2"
+        },
+        {
+          "id": "F",
+          "texto": "x < 4"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 3x + 4 > x + 10. Al reagrupar, (2)x > 6. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x > 3.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-007",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad lineal: 7x−5 ≤ 4x+10.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≥ 5"
+        },
+        {
+          "id": "B",
+          "texto": "x ≤ 5"
+        },
+        {
+          "id": "C",
+          "texto": "x < 5"
+        },
+        {
+          "id": "D",
+          "texto": "x ≤ 6"
+        },
+        {
+          "id": "E",
+          "texto": "x ≤ 4"
+        },
+        {
+          "id": "F",
+          "texto": "x ≥ 6"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 7x − 5 ≤ 4x + 10. Al reagrupar, (3)x ≤ 15. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x ≤ 5.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-008",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Determina el conjunto solución de: 2(x+3) ≥ x+11.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≤ 5"
+        },
+        {
+          "id": "B",
+          "texto": "x > 5"
+        },
+        {
+          "id": "C",
+          "texto": "x ≥ 5"
+        },
+        {
+          "id": "D",
+          "texto": "x ≥ 6"
+        },
+        {
+          "id": "E",
+          "texto": "x ≥ 4"
+        },
+        {
+          "id": "F",
+          "texto": "x ≤ 6"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 2x + 6 ≥ x + 11. Al reagrupar, (1)x ≥ 5. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x ≥ 5.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-009",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución de la desigualdad 3(x−2) < 2x+1?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x > 7"
+        },
+        {
+          "id": "B",
+          "texto": "x ≤ 7"
+        },
+        {
+          "id": "C",
+          "texto": "x < 8"
+        },
+        {
+          "id": "D",
+          "texto": "x < 7"
+        },
+        {
+          "id": "E",
+          "texto": "x < 6"
+        },
+        {
+          "id": "F",
+          "texto": "x > 8"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 3x − 6 < 2x + 1. Al reagrupar, (1)x < 7. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x < 7.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-010",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad lineal: 5−2(x+1) ≥ x−6.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≥ 3"
+        },
+        {
+          "id": "B",
+          "texto": "x < 3"
+        },
+        {
+          "id": "C",
+          "texto": "x ≤ 4"
+        },
+        {
+          "id": "D",
+          "texto": "x ≤ 2"
+        },
+        {
+          "id": "E",
+          "texto": "x ≤ 3"
+        },
+        {
+          "id": "F",
+          "texto": "x ≥ 4"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: −2x + 3 ≥ x − 6. Al reagrupar, (−3)x ≥ −9. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x ≤ 3.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-011",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Determina el conjunto solución de: 4(x−3)+2 > 2(x−1).",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x < 4"
+        },
+        {
+          "id": "B",
+          "texto": "x ≥ 4"
+        },
+        {
+          "id": "C",
+          "texto": "x > 5"
+        },
+        {
+          "id": "D",
+          "texto": "x > 3"
+        },
+        {
+          "id": "E",
+          "texto": "x < 5"
+        },
+        {
+          "id": "F",
+          "texto": "x > 4"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 4x − 10 > 2x − 2. Al reagrupar, (2)x > 8. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x > 4.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-012",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución de la desigualdad 5(x+1)−2x ≤ x+13?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≤ 4"
+        },
+        {
+          "id": "B",
+          "texto": "x ≥ 4"
+        },
+        {
+          "id": "C",
+          "texto": "x < 4"
+        },
+        {
+          "id": "D",
+          "texto": "x ≤ 5"
+        },
+        {
+          "id": "E",
+          "texto": "x ≤ 3"
+        },
+        {
+          "id": "F",
+          "texto": "x ≥ 5"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 3x + 5 ≤ x + 13. Al reagrupar, (2)x ≤ 8. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x ≤ 4.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-013",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad lineal: 8−3(x−2) < 2x−1.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x < 3"
+        },
+        {
+          "id": "B",
+          "texto": "x > 3"
+        },
+        {
+          "id": "C",
+          "texto": "x ≥ 3"
+        },
+        {
+          "id": "D",
+          "texto": "x > 4"
+        },
+        {
+          "id": "E",
+          "texto": "x > 2"
+        },
+        {
+          "id": "F",
+          "texto": "x < 4"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: −3x + 14 < 2x − 1. Al reagrupar, (−5)x < −15. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x > 3.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-014",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Determina el conjunto solución de: 2(3x−1) ≥ 4(x+2).",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≤ 5"
+        },
+        {
+          "id": "B",
+          "texto": "x > 5"
+        },
+        {
+          "id": "C",
+          "texto": "x ≥ 5"
+        },
+        {
+          "id": "D",
+          "texto": "x ≥ 6"
+        },
+        {
+          "id": "E",
+          "texto": "x ≥ 4"
+        },
+        {
+          "id": "F",
+          "texto": "x ≤ 6"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 6x − 2 ≥ 4x + 8. Al reagrupar, (2)x ≥ 10. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x ≥ 5.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-015",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución de la desigualdad 3x−(x+4) ≤ 6?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≥ 5"
+        },
+        {
+          "id": "B",
+          "texto": "x < 5"
+        },
+        {
+          "id": "C",
+          "texto": "x ≤ 6"
+        },
+        {
+          "id": "D",
+          "texto": "x ≤ 5"
+        },
+        {
+          "id": "E",
+          "texto": "x ≤ 4"
+        },
+        {
+          "id": "F",
+          "texto": "x ≥ 6"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 2x − 4 ≤ 6. Al reagrupar, (2)x ≤ 10. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x ≤ 5.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-016",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad lineal: 2(x−5)+7 > 3x−2.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x > −1"
+        },
+        {
+          "id": "B",
+          "texto": "x ≤ −1"
+        },
+        {
+          "id": "C",
+          "texto": "x < 0"
+        },
+        {
+          "id": "D",
+          "texto": "x < −2"
+        },
+        {
+          "id": "E",
+          "texto": "x < −1"
+        },
+        {
+          "id": "F",
+          "texto": "x > 0"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 2x − 3 > 3x − 2. Al reagrupar, (−1)x > 1. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x < −1.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-017",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Determina el conjunto solución de: 4−(2x−3) < x+1.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x < 2"
+        },
+        {
+          "id": "B",
+          "texto": "x ≥ 2"
+        },
+        {
+          "id": "C",
+          "texto": "x > 3"
+        },
+        {
+          "id": "D",
+          "texto": "x > 1"
+        },
+        {
+          "id": "E",
+          "texto": "x < 3"
+        },
+        {
+          "id": "F",
+          "texto": "x > 2"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: −2x + 7 < x + 1. Al reagrupar, (−3)x < −6. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x > 2.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-018",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución de la desigualdad 3(x+2)−2(x−1) ≥ 11?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≥ 3"
+        },
+        {
+          "id": "B",
+          "texto": "x ≤ 3"
+        },
+        {
+          "id": "C",
+          "texto": "x > 3"
+        },
+        {
+          "id": "D",
+          "texto": "x ≥ 4"
+        },
+        {
+          "id": "E",
+          "texto": "x ≥ 2"
+        },
+        {
+          "id": "F",
+          "texto": "x ≤ 4"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: x + 8 ≥ 11. Al reagrupar, (1)x ≥ 3. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x ≥ 3.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-019",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad lineal: 6(x−1) ≤ 2(2x+5).",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≥ 8"
+        },
+        {
+          "id": "B",
+          "texto": "x ≤ 8"
+        },
+        {
+          "id": "C",
+          "texto": "x < 8"
+        },
+        {
+          "id": "D",
+          "texto": "x ≤ 9"
+        },
+        {
+          "id": "E",
+          "texto": "x ≤ 7"
+        },
+        {
+          "id": "F",
+          "texto": "x ≥ 9"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 6x − 6 ≤ 4x + 10. Al reagrupar, (2)x ≤ 16. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x ≤ 8.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-020",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Determina el conjunto solución de: 7−2(x+4) > 3−x.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x > −4"
+        },
+        {
+          "id": "B",
+          "texto": "x ≤ −4"
+        },
+        {
+          "id": "C",
+          "texto": "x < −4"
+        },
+        {
+          "id": "D",
+          "texto": "x < −3"
+        },
+        {
+          "id": "E",
+          "texto": "x < −5"
+        },
+        {
+          "id": "F",
+          "texto": "x > −3"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: −2x − 1 > −x + 3. Al reagrupar, (−1)x > 4. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x < −4.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-021",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución de la desigualdad (x+5)/2 > 4?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x < 3"
+        },
+        {
+          "id": "B",
+          "texto": "x ≥ 3"
+        },
+        {
+          "id": "C",
+          "texto": "x > 4"
+        },
+        {
+          "id": "D",
+          "texto": "x > 3"
+        },
+        {
+          "id": "E",
+          "texto": "x > 2"
+        },
+        {
+          "id": "F",
+          "texto": "x < 4"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 1/2x + 5/2 > 4. Al reagrupar, (1/2)x > 3/2. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x > 3.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-022",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad lineal: (3x−2)/4 ≤ x+1.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≤ −6"
+        },
+        {
+          "id": "B",
+          "texto": "x > −6"
+        },
+        {
+          "id": "C",
+          "texto": "x ≥ −5"
+        },
+        {
+          "id": "D",
+          "texto": "x ≥ −7"
+        },
+        {
+          "id": "E",
+          "texto": "x ≥ −6"
+        },
+        {
+          "id": "F",
+          "texto": "x ≤ −5"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 3/4x − 1/2 ≤ x + 1. Al reagrupar, (−1/4)x ≤ 3/2. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x ≥ −6.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-023",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Determina el conjunto solución de: 2x+(x−3)/3 ≥ 4.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≤ 15/7"
+        },
+        {
+          "id": "B",
+          "texto": "x > 15/7"
+        },
+        {
+          "id": "C",
+          "texto": "x ≥ 22/7"
+        },
+        {
+          "id": "D",
+          "texto": "x ≥ 8/7"
+        },
+        {
+          "id": "E",
+          "texto": "x ≤ 22/7"
+        },
+        {
+          "id": "F",
+          "texto": "x ≥ 15/7"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 7/3x − 1 ≥ 4. Al reagrupar, (7/3)x ≥ 5. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x ≥ 15/7.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-024",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución de la desigualdad (5−x)/2 < (x+1)/2?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x > 2"
+        },
+        {
+          "id": "B",
+          "texto": "x < 2"
+        },
+        {
+          "id": "C",
+          "texto": "x ≥ 2"
+        },
+        {
+          "id": "D",
+          "texto": "x > 3"
+        },
+        {
+          "id": "E",
+          "texto": "x > 1"
+        },
+        {
+          "id": "F",
+          "texto": "x < 3"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: −1/2x + 5/2 < 1/2x + 1/2. Al reagrupar, (−1)x < −2. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x > 2.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-025",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "intermedio",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad lineal: (2x+1)/3 ≥ (x−2)/2.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≤ −8"
+        },
+        {
+          "id": "B",
+          "texto": "x ≥ −8"
+        },
+        {
+          "id": "C",
+          "texto": "x > −8"
+        },
+        {
+          "id": "D",
+          "texto": "x ≥ −7"
+        },
+        {
+          "id": "E",
+          "texto": "x ≥ −9"
+        },
+        {
+          "id": "F",
+          "texto": "x ≤ −7"
+        }
+      ],
+      "respuesta": "B",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: 2/3x + 1/3 ≥ 1/2x − 1. Al reagrupar, (1/6)x ≥ −4/3. Como el coeficiente de x es positivo, se mantiene el sentido al dividir. Resultado: x ≥ −8.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-026",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "avanzado",
+      "tipo": "seleccion_unica",
+      "enunciado": "Determina el conjunto solución de: 3−2(x−1)/3 ≤ (x+5)/3.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≤ 2"
+        },
+        {
+          "id": "B",
+          "texto": "x > 2"
+        },
+        {
+          "id": "C",
+          "texto": "x ≥ 2"
+        },
+        {
+          "id": "D",
+          "texto": "x ≥ 3"
+        },
+        {
+          "id": "E",
+          "texto": "x ≥ 1"
+        },
+        {
+          "id": "F",
+          "texto": "x ≤ 3"
+        }
+      ],
+      "respuesta": "C",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: −2/3x + 11/3 ≤ 1/3x + 5/3. Al reagrupar, (−1)x ≤ −2. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x ≥ 2.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-027",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "avanzado",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución de la desigualdad 4−(3x−2)/2 > (x+6)/2?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x > 1"
+        },
+        {
+          "id": "B",
+          "texto": "x ≤ 1"
+        },
+        {
+          "id": "C",
+          "texto": "x < 2"
+        },
+        {
+          "id": "D",
+          "texto": "x < 1"
+        },
+        {
+          "id": "E",
+          "texto": "x < 0"
+        },
+        {
+          "id": "F",
+          "texto": "x > 2"
+        }
+      ],
+      "respuesta": "D",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: −3/2x + 5 > 1/2x + 3. Al reagrupar, (−2)x > −2. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x < 1.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-028",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "avanzado",
+      "tipo": "seleccion_unica",
+      "enunciado": "Resuelve la desigualdad lineal: 2(3−(x−1)) ≥ 3(x−2)+1.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x ≥ 13/5"
+        },
+        {
+          "id": "B",
+          "texto": "x < 13/5"
+        },
+        {
+          "id": "C",
+          "texto": "x ≤ 18/5"
+        },
+        {
+          "id": "D",
+          "texto": "x ≤ 8/5"
+        },
+        {
+          "id": "E",
+          "texto": "x ≤ 13/5"
+        },
+        {
+          "id": "F",
+          "texto": "x ≥ 18/5"
+        }
+      ],
+      "respuesta": "E",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: −2x + 8 ≥ 3x − 5. Al reagrupar, (−5)x ≥ −13. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x ≤ 13/5.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-029",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "avanzado",
+      "tipo": "seleccion_unica",
+      "enunciado": "Determina el conjunto solución de: −(2x−5)/3+1 < (x+4)/6.",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "x < 12/5"
+        },
+        {
+          "id": "B",
+          "texto": "x ≥ 12/5"
+        },
+        {
+          "id": "C",
+          "texto": "x > 17/5"
+        },
+        {
+          "id": "D",
+          "texto": "x > 7/5"
+        },
+        {
+          "id": "E",
+          "texto": "x < 17/5"
+        },
+        {
+          "id": "F",
+          "texto": "x > 12/5"
+        }
+      ],
+      "respuesta": "F",
+      "explicacion": "Se eliminan paréntesis y se reducen términos semejantes: −2/3x + 8/3 < 1/6x + 2/3. Al reagrupar, (−5/6)x < −2. Como el coeficiente de x es negativo, se invierte el sentido al dividir. Resultado: x > 12/5.",
+      "puntaje": 1
+    },
+    {
+      "id": "MATG-DES-LIN-030",
+      "unidad": "Unidad 0 · Nivelación",
+      "tema": "Desigualdades",
+      "subtema": "Desigualdades Lineales",
+      "dificultad": "avanzado",
+      "tipo": "seleccion_unica",
+      "enunciado": "¿Cuál es la solución de la desigualdad −1 < (2x+3)/5 ≤ 3?",
+      "opciones": [
+        {
+          "id": "A",
+          "texto": "−4 < x ≤ 6"
+        },
+        {
+          "id": "B",
+          "texto": "−4 ≤ x ≤ 6"
+        },
+        {
+          "id": "C",
+          "texto": "−4 < x < 6"
+        },
+        {
+          "id": "D",
+          "texto": "−5 < x ≤ 6"
+        },
+        {
+          "id": "E",
+          "texto": "−4 < x ≤ 7"
+        },
+        {
+          "id": "F",
+          "texto": "−3 < x ≤ 6"
+        }
+      ],
+      "respuesta": "A",
+      "explicacion": "Se resuelven las dos condiciones: x > −4 y x ≤ 6. La intersección de ambas es −4 < x ≤ 6. El signo estricto excluye el extremo correspondiente.",
+      "puntaje": 1
     }
   ]
 }
