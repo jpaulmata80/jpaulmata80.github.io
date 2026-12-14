@@ -92,6 +92,7 @@ footer{text-align:center;padding:25px 20px;color:#6b7a8d;font-size:12px}
 #consulta,#vista-previa,#resumen-bancos{scroll-margin-top:100px}
 @media(max-width:980px){.actions{grid-template-columns:repeat(2,1fr)}.filters{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.nav{padding:11px 16px}.nav-links{gap:10px}.hero{padding:30px 17px}main{padding:18px 13px 45px}.card{padding:16px}.actions{grid-template-columns:1fr 1fr}.action-card{min-height:147px;padding:15px}.grid,.summary{grid-template-columns:1fr}.filters{grid-template-columns:1fr}.search{grid-column:auto}.kpis{gap:8px}.kpi{padding:14px}.kpi strong{font-size:1.5rem}.action-card strong{font-size:13px}.preview{padding:13px}}
+ .numberline svg{max-width:100%;height:auto;margin:8px 0;border-radius:10px;border:1px solid #d8e5f2;background:white}.answer-item .numberline{display:block;margin-top:3px}
 </style>
 </head>
 <body>
@@ -144,6 +145,7 @@ footer{text-align:center;padding:25px 20px;color:#6b7a8d;font-size:12px}
 <div class="status small">Este es un panel de consulta y navegación, no un sistema de usuarios: al estar publicado en GitHub Pages, <strong>no tiene acceso privado ni autenticación</strong>. Los resultados de estudiantes y las evaluaciones oficiales se gestionan en Moodle. La edición de bancos se mantiene en GitHub.</div>
 </main>
 <footer>© 2026 · Panel docente · Bancos de Preguntas Académicos</footer>
+<script src="graficos-recta.js"></script>
 <script>
 "use strict";
 const $=id=>document.getElementById(id);
@@ -291,16 +293,16 @@ function renderPreview(){
  const optionsHTML=choices.map(o=>{
   const correct=state.revealed&&o.id===q.respuesta,incorrect=state.revealed&&state.chosen===o.id&&o.id!==q.respuesta;
   const klass=correct?" correct":incorrect?" incorrect":"";
-  return '<label class="answer-item'+klass+'"><input type="radio" name="previewAnswer" value="'+ESC(o.id)+'" '+(state.chosen===o.id?"checked":"")+'><span class="letter">'+ESC(o.id)+'.</span><span>'+ESC(o.texto)+'</span></label>';
+  return '<label class="answer-item'+klass+'"><input type="radio" name="previewAnswer" value="'+ESC(o.id)+'" '+(state.chosen===o.id?"checked":"")+'><span class="letter">'+ESC(o.id)+'.</span><span>'+ESC(o.texto)+(o.grafico?'<span class="numberline">'+BancoGraficos.svg(o.grafico)+'</span>':'')+'</span></label>';
  }).join("");
  const answer=choices.find(o=>o.id===q.respuesta);
  const message=state.chosen?state.chosen===q.respuesta?"Respuesta seleccionada: correcta.":"Respuesta seleccionada: incorrecta.":"Clave de la pregunta:";
  const feedback=state.revealed?
-  '<div class="feedback" id="previewFeedback"><strong>'+ESC(message)+' '+ESC(answer?.id||"Sin clave")+'</strong><p>'+ESC(answer?.texto||"Respuesta no encontrada")+'</p><p><strong>Explicación:</strong> '+ESC(explanation)+'</p></div>':"";
+  '<div class="feedback" id="previewFeedback"><strong>'+ESC(message)+' '+ESC(answer?.id||"Sin clave")+'</strong><p>'+ESC(answer?.texto||"Respuesta no encontrada")+'</p>'+(answer?.grafico?'<div class="numberline">'+BancoGraficos.svg(answer.grafico)+'</div>':'')+'<p><strong>Explicación:</strong> '+ESC(explanation)+'</p></div>':"";
  $("questionPreview").innerHTML=
   '<div class="preview-head"><div class="meta"><span class="chip">'+ESC(subject.nombre)+'</span><span class="chip gray">'+ESC(labelDifficulty(q.dificultad))+'</span><span class="chip gray">'+ESC(q.id)+'</span></div><span id="previewCounter">'+(idx+1)+' / '+state.filtered.length+'</span></div>'+
   '<p class="small muted">'+ESC(q.unidad||"Sin unidad")+' / '+ESC(q.tema||"Sin tema")+' / '+ESC(q.subtema||"General")+'</p>'+
-  '<h3>'+ESC(q.enunciado)+'</h3>'+
+  '<h3>'+ESC(q.enunciado)+'</h3>'+(q.grafico?'<div class="numberline">'+BancoGraficos.svg(q.grafico)+'</div>':'')+
   (valid?'<div class="answer-grid" role="radiogroup" aria-label="Alternativas de la pregunta">'+optionsHTML+'</div>':
     '<div class="status error">Esta pregunta necesita revisión: alternativas o respuesta inválidas.</div>')+
   feedback+'<div class="preview-controls">'+
