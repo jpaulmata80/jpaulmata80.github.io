@@ -29,6 +29,7 @@ label{display:block;font-size:14px;font-weight:650;margin:0 0 7px}input,select{w
 .progress{height:8px;border-radius:8px;background:#e4eaf1;overflow:hidden;margin:18px 0}.progress>div{height:100%;width:0;background:#2e799b;transition:width .2s}.metric{display:inline-block;padding:10px 15px;border-radius:10px;background:#edf4fa;margin:4px 7px 8px 0}.correct{border-left:4px solid #288b53}.wrong{border-left:4px solid #d05a49}.neutral{border-left:4px solid #9babbc}.review{padding:16px 18px;margin:10px 0;background:#fbfcfe;border-radius:10px;border-top:1px solid #e0e7ef;border-right:1px solid #e0e7ef;border-bottom:1px solid #e0e7ef}
 footer{text-align:center;padding:28px;color:#5d6c7e;font-size:13px}.stat{font-variant-numeric:tabular-nums}
 @media(max-width:600px){.card{padding:17px}.hero{padding:30px 20px}nav{flex-wrap:wrap}.flex button{width:100%}}
+ .grafico-recta{margin:10px 0 17px}.grafico-recta svg,.option svg,.review svg{border:1px solid #d5e4ef;border-radius:9px;background:#fff;margin-top:9px;max-width:100%}
 </style></head><body>
 <header><nav><strong>Banco de Preguntas Académicos</strong><div class="flex"><a href="#inicio" id="navInicio">Inicio</a><a href="panel-docente.html" id="navPanelDocente">Panel docente</a><a href="#docente" id="navDocente">Configurar práctica</a><a href="exportar-moodle.html" id="navExportar">Exportar a Moodle</a><a id="navPortal" href="https://jpaulmata80.github.io/">Portal académico</a></div></nav></header>
 <div class="hero"><div><span class="pill">Plataforma de práctica · Actualización noviembre 2026</span><h1>Bancos de preguntas</h1><p>Universidad y Bachillerato · Configuración docente, prácticas aleatorias y resultados con retroalimentación.</p></div></div>
@@ -52,7 +53,7 @@ footer{text-align:center;padding:28px;color:#5d6c7e;font-size:13px}.stat{font-va
 </section>
 <section id="estudiante" class="hidden">
 <div class="card" id="introPractica"><h2 id="practicaTitulo">Práctica</h2><p id="practicaAsignatura" class="muted"></p><div id="resumenPractica"></div><div id="avisoFecha"></div><button id="comenzar" disabled>Iniciar práctica</button></div>
-<div class="card hidden" id="preguntaCard"><div class="flex" style="justify-content:space-between"><span id="numeroPregunta" class="pill"></span><span id="reloj" class="pill stat" aria-live="polite"></span></div><div class="progress"><div id="barra"></div></div><h2 id="enunciado"></h2><div id="opciones"></div><div class="flex"><button id="siguiente" type="button">Siguiente pregunta</button><button id="terminarAhora" type="button" style="background:#eef2f7;color:#2b4663;border:1px solid #c4d0dc">Terminar repaso</button></div><p class="small muted">Si se agota el tiempo, se registra como omitida y continúa automáticamente.</p></div>
+<div class="card hidden" id="preguntaCard"><div class="flex" style="justify-content:space-between"><span id="numeroPregunta" class="pill"></span><span id="reloj" class="pill stat" aria-live="polite"></span></div><div class="progress"><div id="barra"></div></div><h2 id="enunciado"></h2><div id="graficoEnunciado" class="grafico-recta"></div><div id="opciones"></div><div class="flex"><button id="siguiente" type="button">Siguiente pregunta</button><button id="terminarAhora" type="button" style="background:#eef2f7;color:#2b4663;border:1px solid #c4d0dc">Terminar repaso</button></div><p class="small muted">Si se agota el tiempo, se registra como omitida y continúa automáticamente.</p></div>
 <div class="card hidden" id="resultadoCard"><h2>Resultado de tu práctica</h2><div id="resumenResultado"></div><h3>Revisión de respuestas</h3><div id="revision"></div><div class="flex"><button id="reintentar">Hacer otro intento</button><button id="volver" type="button">Finalizar repaso</button></div></div>
 <div class="card hidden" id="finRepaso" aria-live="polite">
  <div style="font-size:42px" aria-hidden="true">✓</div>
@@ -64,6 +65,7 @@ footer{text-align:center;padding:28px;color:#5d6c7e;font-size:13px}.stat{font-va
 </div>
 </section>
 </main><footer>© 2026 · Jean Paul Mata Quevedo · Recurso de autoaprendizaje. Las calificaciones aquí no son oficiales.</footer>
+<script src="graficos-recta.js"></script>
 <script>
 "use strict";
 const $=id=>document.getElementById(id), BASE=new URL("./",location.href), TZ="America/Guayaquil";
@@ -272,15 +274,15 @@ function start(){if(!isAvailable().ok)return intro();hasReviewInSession=false;
  let pool=eligible.filter(q=>!prevIds.includes(q.id));if(pool.length<cfg.n)pool=eligible;
  instancias=shuffle(pool).slice(0,cfg.n).map(q=>({...q,opciones:shuffle(q.opciones)}));prevIds=instancias.map(q=>q.id);
  entries=instancias.map(q=>({respuesta:null,agotada:false}));actual=0;$("introPractica").classList.add("hidden");$("resultadoCard").classList.add("hidden");$("finRepaso").classList.add("hidden");$("preguntaCard").classList.remove("hidden");renderPregunta();}
-function renderPregunta(){clearClock();locked=false;remaining=cfg.s;const q=instancias[actual];$("numeroPregunta").textContent="Pregunta "+(actual+1)+" de "+cfg.n;$("barra").style.width=(actual/cfg.n*100)+"%";$("enunciado").textContent=q.enunciado;
- $("opciones").innerHTML=q.opciones.map(o=>'<label class="option"><input type="radio" name="respuesta" value="'+esc(o.id)+'"> <span>'+esc(o.texto)+'</span></label>').join("");
+function renderPregunta(){clearClock();locked=false;remaining=cfg.s;const q=instancias[actual];$("numeroPregunta").textContent="Pregunta "+(actual+1)+" de "+cfg.n;$("barra").style.width=(actual/cfg.n*100)+"%";$("enunciado").textContent=q.enunciado;$("graficoEnunciado").innerHTML=q.grafico?BancoGraficos.svg(q.grafico):"";
+ $("opciones").innerHTML=q.opciones.map(o=>'<label class="option"><input type="radio" name="respuesta" value="'+esc(o.id)+'"> <span>'+esc(o.texto)+(o.grafico?BancoGraficos.svg(o.grafico):"")+'</span></label>').join("");
  $("siguiente").textContent=actual===cfg.n-1?"Finalizar práctica":"Siguiente pregunta";$("reloj").textContent=remaining+" s";
  let deadline=Date.now()+cfg.s*1000;clock=setInterval(()=>{remaining=Math.max(0,Math.ceil((deadline-Date.now())/1000));$("reloj").textContent=remaining+" s";if(remaining===0){entries[actual].agotada=true;advance()}},200)}
 function advance(){if(locked)return;locked=true;const checked=document.querySelector('input[name="respuesta"]:checked');entries[actual].respuesta=checked?checked.value:null;clearClock();if(actual>=cfg.n-1){finish()}else{actual++;renderPregunta()}}
 function finish(){clearClock();$("preguntaCard").classList.add("hidden");$("resultadoCard").classList.remove("hidden");
  let aciertos=0,omisiones=0;const revisions=instancias.map((q,i)=>{const r=entries[i];let ok=r.respuesta===q.respuesta;if(ok)aciertos++;if(!r.respuesta)omisiones++;return {q,r,ok}});
  let nota=(aciertos/cfg.n*10).toFixed(2);lastSummary={nota,aciertos,total:cfg.n,fecha:Date.now()};hasReviewInSession=true;$("resumenResultado").innerHTML='<div class="metric"><strong>'+nota+'/10</strong> nota referencial</div><div class="metric">'+aciertos+' aciertos</div><div class="metric">'+(cfg.n-aciertos-omisiones)+' errores</div><div class="metric">'+omisiones+' omisiones</div><p>Resultado: '+Math.round(aciertos/cfg.n*100)+'% de respuestas correctas.</p>';
- $("revision").innerHTML=revisions.map((v,i)=>'<article class="review '+(v.ok?"correct":v.r.respuesta?"wrong":"neutral")+'"><strong>'+(i+1)+'. '+esc(v.q.enunciado)+'</strong><p class="small">'+(v.ok?"Respuesta correcta":v.r.agotada?"Tiempo agotado":v.r.respuesta?"Respuesta incorrecta":"Sin responder")+'</p><p class="small">Tu respuesta: '+esc(v.r.respuesta?v.q.opciones.find(o=>o.id===v.r.respuesta)?.texto:"Omitida")+'</p><p class="small">Respuesta correcta: <strong>'+esc(v.q.opciones.find(o=>o.id===v.q.respuesta)?.texto)+'</strong></p><p class="small muted">'+esc(v.q.explicacion)+'</p></article>').join("");
+ $("revision").innerHTML=revisions.map((v,i)=>'<article class="review '+(v.ok?"correct":v.r.respuesta?"wrong":"neutral")+'"><strong>'+(i+1)+'. '+esc(v.q.enunciado)+'</strong>'+(v.q.grafico?BancoGraficos.svg(v.q.grafico):"")+'<p class="small">'+(v.ok?"Respuesta correcta":v.r.agotada?"Tiempo agotado":v.r.respuesta?"Respuesta incorrecta":"Sin responder")+'</p><p class="small">Tu respuesta: '+esc(v.r.respuesta?v.q.opciones.find(o=>o.id===v.r.respuesta)?.texto:"Omitida")+'</p><p class="small">Respuesta correcta: <strong>'+esc(v.q.opciones.find(o=>o.id===v.q.respuesta)?.texto)+'</strong>'+(v.q.opciones.find(o=>o.id===v.q.respuesta)?.grafico?BancoGraficos.svg(v.q.opciones.find(o=>o.id===v.q.respuesta).grafico):"")+'</p><p class="small muted">'+esc(v.q.explicacion)+'</p></article>').join("");
  registerAttempt();
  try{localStorage.setItem(lastKey(cfg),JSON.stringify(lastSummary))}catch{}
  const disponible=isAvailable();
