@@ -430,7 +430,16 @@ function updatePreview(){
 
 function xmlHtml(s){return "<p>"+escapeHtml(s).replace(/\r\n?|\n/g,"<br>")+"</p>"}
 function safeCDATA(text){return String(text).replace(/]]>/g,"]]]]><![CDATA[>")}
-function createMoodleXML(subject,questions,config={mode:"none"}){
+async function createMoodleXML(subject,questions,config={mode:"none"}){
+ const pngCache=new Map();
+ const rendered=async (htmlText,graph,filename)=>{
+  if(!graph)return {html:xmlHtml(htmlText),attachment:""};
+  const key=JSON.stringify(graph);
+  if(!pngCache.has(key))pngCache.set(key,await BancoGraficos.pngBase64(graph));
+  const png=pngCache.get(key);
+  const img='<img src="@@PLUGINFILE@@/'+filename+'" width="420" height="100" alt="'+escapeHtml(BancoGraficos.description(graph))+'">';
+  return {html:xmlHtml(htmlText)+img,attachment:'<file name="'+filename+'" path="/" encoding="base64">'+png+'</file>'};
+ };
  const categories=new Map();
  for(const q of questions){
   const path=categoryPathFor(subject,q,config);
@@ -446,7 +455,8 @@ function createMoodleXML(subject,questions,config={mode:"none"}){
    const grade=Number(q.puntaje===undefined?1:q.puntaje).toFixed(7);
    lines.push('  <question type="multichoice">');
    lines.push('    <name><text>'+escapeXml(name)+'</text></name>');
-   lines.push('    <questiontext format="html"><text><![CDATA['+safeCDATA(xmlHtml(q.enunciado))+']]></text></questiontext>');
+   const questionMedia=await rendered(q.enunciado,q.grafico,q.id+'-enunciado.png');
+   lines.push('    <questiontext format="html"><text><![CDATA['+safeCDATA(questionMedia.html)+']]></text>'+questionMedia.attachment+'</questiontext>');
    lines.push('    <generalfeedback format="html"><text><![CDATA['+safeCDATA(xmlHtml(q.explicacion))+']]></text></generalfeedback>');
    lines.push('    <defaultgrade>'+grade+'</defaultgrade>');
    lines.push('    <penalty>0.3333333</penalty>');
@@ -457,7 +467,9 @@ function createMoodleXML(subject,questions,config={mode:"none"}){
    for(const opt of q.opciones){
     const correct=opt.id===q.respuesta;
     lines.push('    <answer fraction="'+(correct?"100":"0")+'" format="html">');
-    lines.push('      <text><![CDATA['+safeCDATA(xmlHtml(opt.texto))+']]></text>');
+    const optionMedia=await rendered(opt.texto,opt.grafico,q.id+'-opcion-'+opt.id+'.png');
+    lines.push('      <text><![CDATA['+safeCDATA(optionMedia.html)+']]></text>');
+    if(optionMedia.attachment)lines.push('      '+optionMedia.attachment);
     lines.push('      <feedback format="html"><text><![CDATA[<p>'+(correct?"Correcto.":"Revisa tu procedimiento.")+'</p>]]></text></feedback>');
     lines.push('    </answer>');
    }
@@ -527,15 +539,24 @@ function zipFiles(files){
  return new Blob([...locals,...centrals,end],{type:"application/zip"});
 }
 
-function startDownload(){
+async function startDownload(){
  const reports=buildReports().filter(r=>r.toExport>0);
  const cap=limitValue();
  if(cap===null||!reports.length||loading.size||!selectedDifficulties().size||categoryErrors(reports).length){updatePreview();return}
- const files=reports.map(r=>{
-  const subset=shuffledSubset(r.valid,cap);
-  const name=slug(r.subject.id)+"-moodle-"+localDay()+".xml";
-  return {name,content:createMoodleXML(r.subject,subset,getCategoryConfig(r.subject))};
- });
+ const files=[];
+ try{
+  $("download").disabled=true;
+  $("exportStatus").textContent="Preparando gráficos y archivos Moodle…";
+  for(const r of reports){
+   const subset=shuffledSubset(r.valid,cap);
+   const name=slug(r.subject.id)+"-moodle-"+localDay()+".xml";
+   files.push({name,content:await createMoodleXML(r.subject,subset,getCategoryConfig(r.subject))});
+  }
+ }catch(error){
+  $("exportStatus").textContent="No se pudo preparar el XML: "+error.message;
+  updatePreview();
+  return;
+ }finally{$("download").disabled=false}
  if(files.length===1){
   downloadBlob(new Blob([files[0].content],{type:"application/xml;charset=utf-8"}),files[0].name);
  }else{
@@ -605,5 +626,6 @@ $("clearTopics").addEventListener("click",()=>{
 $("download").addEventListener("click",startDownload);
 init();
 </script>
+<script src="graficos-recta.js"></script>
 </body>
 </html>
